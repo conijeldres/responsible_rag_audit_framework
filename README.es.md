@@ -53,7 +53,7 @@ Este proyecto audita si una respuesta generada:
 
 ## Implementación actual
 
-La versión actual implementará un sistema baseline simple de estilo RAG en Python.
+La versión actual implementa un pipeline de referencia de tipo RAG, de carácter ligero, en Python.
 
 La primera versión es intencionalmente ligera. No utiliza APIs externas de LLMs, sistemas reales de salud ni datos reales de pacientes. El objetivo es crear resultados transparentes y auditables antes de incorporar arquitecturas de recuperación o generación más complejas.
 
