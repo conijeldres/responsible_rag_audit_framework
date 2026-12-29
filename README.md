@@ -53,7 +53,7 @@ This project audits whether a generated answer:
 
 ## Current Implementation
 
-The current version will implement a simple baseline RAG-style system in Python.
+The current version implements a lightweight baseline RAG-style pipeline in Python.
 
 The first version is intentionally lightweight. It does not use external LLM APIs, production healthcare systems, or real patient data. The goal is to create transparent and auditable outputs before introducing more complex retrieval or generation architectures.
 
